@@ -33,14 +33,17 @@ This repo builds [`bitcoind`] in an [auditable way](https://github.com/lnliz/doc
 
 > **NOTE:** For an always up-to-date list see: https://hub.docker.com/r/lnliz/bitcoind/tags
 
-* `v32.1` (most current)
+* `v32.2` (most current)
+* `v32.1`
 *
-* `v31.3` (most current 31.x)
+* `v31.4` (most current 31.x)
+* `v31.3`
 * `v31.2`
 * `v31.1`
 * `v31.0`
 *
-* `v30.5` (most current 30.x)
+* `v30.6` (most current 30.x)
+* `v30.5`
 * `v30.4`
 * `v30.3`
 * `v30.2` 
@@ -75,8 +78,8 @@ This repo builds [`bitcoind`] in an [auditable way](https://github.com/lnliz/doc
 Build an image without pushing it to a registry:
 
 ```bash
-docker build --build-arg BUILD_JOBS=2 -t bitcoind-local:32.1 32.1/
-docker run --rm bitcoind-local:32.1 --version
+docker build --build-arg BUILD_JOBS=2 -t bitcoind-local:32.2 32.2/
+docker run --rm bitcoind-local:32.2 --version
 ```
 
 `BUILD_JOBS` limits the compile jobs per image. If omitted, the build uses the
@@ -90,7 +93,7 @@ available CPU count. Set a lower value when building versions in parallel.
 First pull the image from [Docker Hub]:
 
 ```bash
-docker pull lnliz/bitcoind:v32.1
+docker pull lnliz/bitcoind:v32.2
 ```
 
 > **NOTE:** Running above will automatically choose native architecture of your CPU.
@@ -100,7 +103,7 @@ docker pull lnliz/bitcoind:v32.1
 Or, to pull a specific CPU architecture:
 
 ```bash
-docker pull lnliz/bitcoind:v32.1-arm64v8
+docker pull lnliz/bitcoind:v32.2-arm64v8
 ```
 
 #### Start
@@ -121,7 +124,7 @@ docker run  -it  --rm  --detach \
     -p 28332:28332 \
     -p 28333:28333 \
     --name bitcoind \
-    lnliz/bitcoind:v32.1
+    lnliz/bitcoind:v32.2
 ```
 
 That will run bitcoind such that:
@@ -184,7 +187,7 @@ services:
   bitcoin:
     container_name: bitcoind
     user: 1000:1000
-    image: lnliz/bitcoind:v32.1
+    image: lnliz/bitcoind:v32.2
     volumes:
       - ./bitcoin:/data/.bitcoin
     restart: on-failure
