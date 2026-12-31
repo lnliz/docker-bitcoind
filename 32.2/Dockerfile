@@ -9,7 +9,7 @@ ARG VERSION=32.2
 ARG ARCH
 
 # Define default versions so that they don't have to be repeated throughout the file
-ARG VER_ALPINE=3.24
+ARG VER_ALPINE=3.25
 
 # $USER name, and data $DIR to be used in the `final` image
 ARG USER=bitcoind
