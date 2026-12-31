@@ -165,7 +165,7 @@ RUN apk add --no-cache \
     chrpath \
     file \
     libevent-dev \
-    libressl \
+    openssl-dev \
     libtool \
     linux-headers \
     zeromq-dev \
