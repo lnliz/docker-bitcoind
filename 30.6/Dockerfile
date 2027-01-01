@@ -248,13 +248,10 @@ RUN mkdir -p "$DIR/.bitcoin/"
 # Expose volume containing all `bitcoind` data
 VOLUME $DIR/.bitcoin/
 
-# REST interface
-EXPOSE 8080
-
 # P2P network (mainnet, testnet & regnet, signet respectively)
 EXPOSE 8333 18333 18444 38333
 
-# RPC interface (mainnet, testnet & regnet, signet respectively)
+# RPC and optional REST (mainnet, testnet3, regtest, signet)
 EXPOSE 8332 18332 18443 38332
 
 # ZMQ ports (for transactions & blocks respectively)
