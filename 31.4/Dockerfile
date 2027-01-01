@@ -227,7 +227,6 @@ LABEL maintainer="Liz (liz.ln@proton.me)"
 
 RUN apk add --no-cache \
     libevent \
-    libsodium \
     libstdc++ \
     libzmq \
     sqlite-libs
